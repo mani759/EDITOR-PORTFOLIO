@@ -6,17 +6,30 @@ const projects = [
   {
     title: "Cinematic Storytelling",
     category: "YouTube Editing",
-    video: "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175991/project-1.mp4",
+    thumbnail: "/thumbnails/project-1.jpg",
+    video:
+      "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175991/project-1.mp4",
   },
   {
     title: "High Retention Edit",
     category: "Short Form Content",
-    video: "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175936/project-2_1.mp4",
+    thumbnail: "/thumbnails/project-2.jpg",
+    video:
+      "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175936/project-2_1.mp4",
   },
   {
     title: "Motion Design",
     category: "Motion Graphics",
-    video: "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175992/project-3.mp4",
+    thumbnail: "/thumbnails/project-3.jpg",
+    video:
+      "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175992/project-3.mp4",
+  },
+  {
+    title: "Culinary Reel",
+    category: "Food & Restaurant Content",
+    thumbnail: "/thumbnails/project-4.png",
+    video:
+      "https://res.cloudinary.com/vtqjiruv/video/upload/v1797664545/s-2-finalmp4.mp4",
   },
 ];
 
@@ -54,7 +67,7 @@ const Work = () => {
               onClick={() => setSelectedVideo(project.video)}
             >
               <img
-                src={`/thumbnails/project-${index + 1}.jpg`}
+                src={project.thumbnail}
                 alt={project.title}
               />
 
