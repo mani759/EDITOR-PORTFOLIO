@@ -25,8 +25,8 @@ const projects = [
       "https://res.cloudinary.com/vtqjiruv/video/upload/v1795175992/project-3.mp4",
   },
   {
-    title: "Culinary Reel",
-    category: "Food & Restaurant Content",
+    title: "Short form",
+    category: "Authentic Short Form Content",
     thumbnail: "/thumbnails/project-4.png",
     video:
       "https://res.cloudinary.com/vtqjiruv/video/upload/v1797664545/s-2-finalmp4.mp4",
@@ -66,10 +66,7 @@ const Work = () => {
               className="project-video"
               onClick={() => setSelectedVideo(project.video)}
             >
-              <img
-                src={project.thumbnail}
-                alt={project.title}
-              />
+              <img src={project.thumbnail} alt={project.title} />
 
               <div className="project-overlay">
                 <div className="project-play">
